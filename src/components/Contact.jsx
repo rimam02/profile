@@ -66,7 +66,7 @@ function Contact() {
           </h3>
 
           <p>
-            I’m open to frontend projects, learning opportunities and creative
+            I’m open to software development and AI projects, learning opportunities and creative
             collaborations. Feel free to reach out!
           </p>
 

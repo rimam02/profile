@@ -1,8 +1,4 @@
 import profile from "../assets/profile.jpg";
-import flashcards from "../assets/flashcards.png";
-import localkart from "../assets/localkart.png";
-import budgeter from "../assets/budgeter.png";
-import vinyl from "../assets/vinyl.png";
 
 
 function Hero() {
@@ -15,12 +11,11 @@ function Hero() {
   <h1>
   Hello, I’m <span>Rima</span>
   <br />
-  Frontend Developer
+  Full-Stack Developer | AI & ML | CSE Undergraduate
 </h1>
 
   <p>
-    B.Tech CSE student crafting responsive and creative web experiences with
-    React and modern UI design.
+    Computer Science undergraduate building responsive web applications, REST APIs and AI/ML projects.
   </p>
 
 
@@ -44,27 +39,27 @@ function Hero() {
 
       <div className="project-collage frame-collage">
         <div className="shot frame-shot top-left">
-          <img src={localkart} alt="LocalKart Project" />
+          <div className="hero-skill-tile"><i className="bi bi-code-slash" aria-hidden="true"/><span>Full-Stack</span></div>
         </div>
 
         <div className="shot frame-shot top-right">
-          <img src={flashcards} alt="Flashcards Project" />
+          <div className="hero-skill-tile"><i className="bi bi-server" aria-hidden="true"/><span>REST APIs</span></div>
         </div>
 
         <div className="profile-showcase center-profile">
           <img src={profile} alt="Rima Maji" />
           <div>
             <h3>Rima Maji</h3>
-            <p>Frontend Developer</p>
+            <p>Full-Stack Developer | AI & ML | CSE Undergraduate</p>
           </div>
         </div>
 
         <div className="shot frame-shot bottom-left">
-          <img src={vinyl} alt="Vinyl Website Project" />
+          <div className="hero-skill-tile"><i className="bi bi-cpu" aria-hidden="true"/><span>AI & ML</span></div>
         </div>
 
         <div className="shot frame-shot bottom-right">
-          <img src={budgeter} alt="Budgeter Project" />
+          <div className="hero-skill-tile"><i className="bi bi-diagram-3" aria-hidden="true"/><span>Algorithms</span></div>
         </div>
 
       </div>

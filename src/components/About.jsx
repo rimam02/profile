@@ -8,30 +8,27 @@ function About() {
         <h2>About Me</h2>
 
         <p className="about-intro">
-          I’m a B.Tech Computer Science student at ITM Skills University with a
-          passion for building responsive, creative and user-friendly web
-          experiences.
+          Computer Science undergraduate and full-stack developer with academic project experience in responsive web applications, REST APIs, authentication and SQL/NoSQL databases.
         </p>
 
         <p className="about-intro">
-          I enjoy turning ideas into real projects using modern technologies and
-          improving my frontend development skills step by step.
+          Additional experience in machine learning, prompt engineering and algorithm benchmarking.
         </p>
 
         <div className="about-stats">
           <div>
-            <h3>8+</h3>
-            <p>Projects</p>
+            <h3>5</h3>
+            <p>Featured projects</p>
           </div>
 
           <div>
-            <h3>8+</h3>
-            <p>Skills</p>
+            <h3>8.7</h3>
+            <p>CGPA</p>
           </div>
 
           <div>
-            <h3>100%</h3>
-            <p>Passion</p>
+            <h3>III</h3>
+            <p>Semester</p>
           </div>
         </div>
       </div>
@@ -48,10 +45,9 @@ function About() {
 
         <div className="about-card orange-card">
           <div className="about-icon">💻</div>
-          <h3>Frontend Developer</h3>
+          <h3>Software Development</h3>
           <p>
-            I build responsive and interactive websites using HTML, CSS,
-            JavaScript, React and modern frontend tools.
+            I build web applications and academic prototypes using React, Node.js, Python and SQL.
           </p>
         </div>
 
@@ -59,8 +55,7 @@ function About() {
           <div className="about-icon">🎨</div>
           <h3>Creative Learner</h3>
           <p>
-            Apart from coding, I enjoy dancing, sports, adventures and exploring
-            creative design ideas.
+            Apart from coding, I enjoy dancing, swimming and chess.
           </p>
         </div>
       </div>
